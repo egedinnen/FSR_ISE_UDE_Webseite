@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - FSR ISE</title>
+</head>
+
+<body>
+    <div class="fsr-content fsr-animate">
+        <div class="fsr-hero">
+            <h1>Welcome to the FSR ISE</h1>
+            <p class="fsr-lead">Your Student Representative Council for International Studies in Engineering</p>
+            <a href="contact.php" class="fsr-btn">Get in Touch</a>
+        </div>
+
+        <div class="fsr-grid">
+            <div class="fsr-card">
+                <i class="fas fa-users fsr-card-icon"></i>
+                <h3>1400+ Students</h3>
+                <p>We proudly represent over 1400 students in the ISE programs. We are here for you, advocating for your
+                    needs and making your university life better.</p>
+            </div>
+            <div class="fsr-card">
+                <i class="fas fa-graduation-cap fsr-card-icon"></i>
+                <h3>ISE Portal</h3>
+                <p>Looking for detailed guides, study materials, and student advice? Check out our official student
+                    platform, built by students for students.</p>
+                <a href="https://iseportal.com" target="_blank" class="fsr-btn">Visit iseportal.com</a>
+            </div>
+            <div class="fsr-card">
+                <i class="fas fa-laptop-code fsr-card-icon"></i>
+                <h3>FSR Moodle Course</h3>
+                <p>Join our official Moodle course to stay updated with the latest announcements, job offers, and
+                    important study materials.</p>
+                <a href="https://lehre.moodle.uni-due.de/course/view.php?id=3679" target="_blank" class="fsr-btn">Go to
+                    Moodle</a>
+            </div>
+        </div>
+
+        <div class="fsr-alert" style="margin-top: 3rem;">
+            <div class="fsr-alert-title">
+                <i class="fas fa-info-circle"></i> About Us
+            </div>
+            <p>The ISE Student Council (Fachschaftsrat) is a group of elected students who volunteer to help their
+                peers. Whether you have problems with a professor, need help planning your semester, or just want to
+                hang out at our events, we are your first point of contact!</p>
+        </div>
+    </div>
+
+    <script>
+        // Simple Intersection Observer for scroll animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.fsr-card, .fsr-alert').forEach(el => {
+                el.style.opacity = 0;
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'all 0.6s ease-out';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+
+</html>

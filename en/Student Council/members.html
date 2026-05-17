@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Members - FSR ISE</title>
+</head>
+
+<body>
+    <div class="fsr-content">
+        <h1>FSR ISE Members</h1>
+        <p>Meet the elected student representatives of the ISE Fachschaftsrat. We are here to support you throughout
+            your studies.</p>
+
+        <div class="fsr-table-wrapper">
+            <table class="fsr-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                        <th>Student Email</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Eren</td>
+                        <td>Aditatar</td>
+                        <td><a href="mailto:eren.aditatar@stud.uni-due.de">eren.aditatar@stud.uni-due.de</a></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Mohammad Asad</td>
+                        <td>Akhtar</td>
+                        <td><a href="mailto:mohammad.akhtar@stud.uni-due.de">mohammad.akhtar@stud.uni-due.de</a></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Parsa</td>
+                        <td>Allahyarirad</td>
+                        <td><a href="mailto:parsa.allahyarirad@stud.uni-due.de">parsa.allahyarirad@stud.uni-due.de</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Mustafa Kemal</td>
+                        <td>Cosgun</td>
+                        <td><a href="mailto:mustafa.cosgun@stud.uni-due.de">mustafa.cosgun@stud.uni-due.de</a></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Ege</td>
+                        <td>Dinnen</td>
+                        <td><a href="mailto:ege.dinnen@uni-due.de">ege.dinnen@uni-due.de</a></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Müge</td>
+                        <td>Huyugüzel</td>
+                        <td><a href="mailto:muege.huyuguezel@stud.uni-due.de">muege.huyuguezel@stud.uni-due.de</a></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Tugba</td>
+                        <td>Kaptan</td>
+                        <td><a href="mailto:tugba.kaptan@stud.uni-due.de">tugba.kaptan@stud.uni-due.de</a></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Mustafa Ismail</td>
+                        <td>Kocabas</td>
+                        <td><a href="mailto:mustafa.kocabas@stud.uni-due.de">mustafa.kocabas@stud.uni-due.de</a></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Soham Manas</td>
+                        <td>Kumthekar</td>
+                        <td><a href="mailto:soham.kumthekar@stud.uni-due.de">soham.kumthekar@stud.uni-due.de</a></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Antonina</td>
+                        <td>Kwiatkowska</td>
+                        <td><a
+                                href="mailto:antonina.kwiatkowska@stud.uni-due.de">antonina.kwiatkowska@stud.uni-due.de</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Adithye</td>
+                        <td>Nambiar</td>
+                        <td><a href="mailto:adithye.nambiar@stud.uni-due.de">adithye.nambiar@stud.uni-due.de</a></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Kancho</td>
+                        <td>Novakov</td>
+                        <td><a href="mailto:kancho.novakov@stud.uni-due.de">kancho.novakov@stud.uni-due.de</a></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Sencer</td>
+                        <td>Öncü</td>
+                        <td><a href="mailto:sencer.oencue@stud.uni-due.de">sencer.oencue@stud.uni-due.de</a></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Güney</td>
+                        <td>Özsöyler</td>
+                        <td><a href="mailto:gueney.oezsoeyler@stud.uni-due.de">gueney.oezsoeyler@stud.uni-due.de</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Akin</td>
+                        <td>Zortuk</td>
+                        <td><a href="mailto:akin.zortuk@stud.uni-due.de">akin.zortuk@stud.uni-due.de</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const rows = document.querySelectorAll('tbody tr');
+            rows.forEach((row, index) => {
+                row.style.opacity = 0;
+                row.style.transform = 'translateX(-20px)';
+                setTimeout(() => {
+                    row.style.transition = 'all 0.4s ease';
+                    row.style.opacity = 1;
+                    row.style.transform = 'translateX(0)';
+                }, 50 * index);
+            });
+        });
+    </script>
+</body>
+
+</html>
